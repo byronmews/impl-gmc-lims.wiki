@@ -1,7 +1,13 @@
-# Welcome to the impl-gmc-lims wiki!
+# Welcome to the impl-gmc-lims wiki
 
-Most info is in the [readme](https://github.com/byronmews/impl-gmc-lims/blob/master/README.md) and code comments. 
+Most information is found within the [readme](https://github.com/byronmews/impl-gmc-lims/blob/master/README.md) and code comments. 
 
-A version copy of the empty database is within /bin.
+* A versioned copy of the empty database is within /bin.
+
+* Navigate from new participants form, which defaults on loading.
+
+***
+**New participant entry and database search**
 
 
+<img src="https://user-images.githubusercontent.com/8834326/45036432-68652280-b054-11e8-9065-1bcf3c342788.png" alt="Image" width="800">
