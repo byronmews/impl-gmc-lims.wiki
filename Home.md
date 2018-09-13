@@ -1,4 +1,4 @@
-# Welcome to the Imperial GMC lab lims wiki
+# Welcome to the Imperial GMC lab wiki
 
 Most information is found within the [readme](https://github.com/byronmews/impl-gmc-lims/blob/master/README.md) and code comments. 
 
