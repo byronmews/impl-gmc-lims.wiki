@@ -11,7 +11,7 @@ More information is found within the [readme](https://github.com/byronmews/impl-
 * Searching based on an incremental VBA filter which takes in characters as they are written with the text box and filtering participant_id, surname or nhs_number attributes in the database.
 
 ***
-**New Participant form, with core participant demographics entry, database search, and subform links **
+**New Participant form, with core participant demographics entry, database search, and subform links**
 
 <img src="https://user-images.githubusercontent.com/8834326/45036432-68652280-b054-11e8-9065-1bcf3c342788.png" alt="Image" width="800">
 
