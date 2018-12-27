@@ -1,6 +1,6 @@
 # Welcome to the Imperial GMC lab wiki
 
-Most information is found within the [readme](https://github.com/byronmews/impl-gmc-lims/blob/master/README.md) and code comments. 
+More information is found within the [readme](https://github.com/byronmews/impl-gmc-lims/blob/master/README.md) and code comments. 
 
 * A versioned copy of the empty database is within /bin.
 
@@ -28,5 +28,4 @@ Most information is found within the [readme](https://github.com/byronmews/impl-
 * Reporting specific to gmc requirements, with prebuilt pivot tables updated on local system if export selected.
 
 <img src="https://user-images.githubusercontent.com/8834326/50483971-0e62e100-09e6-11e9-8e1a-cd729e563dad.PNG" alt="Image" width="800">
-
 
